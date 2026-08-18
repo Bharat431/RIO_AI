@@ -1,0 +1,22 @@
+INFO:     127.0.0.1:59918 - "GET /health HTTP/1.1" 200 OK
+[Agent] PDF context empty, researching with Tavily...
+[Agent] Researching with Tavily...
+[Agent] Tavily found 5 web chunks
+[Agent] Web research answer, skipping strict re-answer
+INFO:     127.0.0.1:57127 - "POST /ask HTTP/1.1" 200 OK
+[Agent] PDF only mentions 'python' but not the question, researching with Tavily...
+[Agent] Researching with Tavily...
+[Agent] Tavily found 6 web chunks
+[Agent] Web research answer, skipping strict re-answer
+INFO:     127.0.0.1:54614 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60188 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60188 - "GET /md-renderer.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52452 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52452 - "GET /style.css?v=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52452 - "GET /md-renderer.js?v=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52452 - "GET /app.js?v=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56656 - "GET /style.css?v=7 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56656 - "GET /md-renderer.js?v=1 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56656 - "GET /app.js?v=6 HTTP/1.1" 304 Not Modified
